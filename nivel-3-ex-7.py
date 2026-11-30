@@ -12,7 +12,7 @@ while opcao != 5:
             alunos.append(Cadastrar)
             print(alunos)
     elif opcao == 2:
-        alunos = ["ana vitória", "Maria Laura", "Tubas Barbosa", "Lorenzo Barbosa", "Henrique Sicsu", "Arthur Abadi", "Willian Petry", "Ana Clara"]
+        alunos = ["Ana Vitória", "Maria Laura", "Tubas Barbosa", "Lorenzo Barbosa", "Henrique Sicsu", "Arthur Abadi", "Willian Petry", "Ana Clara"]
         for contador in range(8):
     
                 AnaVi = "Aluno 1: Ana Vitória"

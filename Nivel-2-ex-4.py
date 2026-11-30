@@ -17,7 +17,6 @@ for nota in notas:
 
 media = soma / len(notas)
 
-# 4. MOSTRAR TUDO
 print("\n--- RESULTADO ---")
 print("Todas as notas:", notas)
 print("Soma:", soma)
