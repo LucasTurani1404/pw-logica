@@ -1,7 +1,9 @@
-celsius = float(input("Digite a temperatura em Celsius: "))
-fahrenheit = (celsius * 1.8) + 32
-print(f"Temperatura em Fahrenheit {fahrenheit:.1f}°F\n")
+nome = (input("Seu nome: "))
+trabalho = (input("Seu trabalho: "))
+horas = float(input("Horas trabalhadas por semana: "))
+valor = float(input("Valor por hora: "))
 
-fahrenheit_in = float(input("Digite a temperatura em fahrenheit: "))
-celsius_out = (fahrenheit_in - 32) / 1.8
-print(f"Temperatura em celsiu: {celsius_out:.1f}°C")
+somahora = valor * 31
+somasemana = somahora * 4
+
+print(f"{nome} trabalhando como {trabalho}, recebe por hora {valor}, por semana {somahora} e por mes {somasemana}")
