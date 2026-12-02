@@ -1,4 +1,4 @@
-tabuleiro = [[" ", " ", " "], [" ", " ", " "], [" ", " ", " "]]
+tabuleiro = [["", "", ""], ["", "", ""], ["", "", ""]]
 
 def mostrar(tabuleiro):
     print()
@@ -27,7 +27,7 @@ def venceu(tabuleiro, simbolo):
         return True
     
     while True:
-        tabuleiro = [[" ", " ", " "], [" ", " ", " "], [" ", " ", " "]]
+        tabuleiro = [["", "", ""], ["", "", ""], ["", "", ""]]
         jogador = "X"
         jogadas = 0
         
