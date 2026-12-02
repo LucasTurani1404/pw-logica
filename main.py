@@ -1,21 +1,10 @@
-produto1 = input("Digite o nome de 1 produto: ")
-preco1 = float(input(f"Digite o Preço do primeiro: R$ "))
-quantos1 = float(input(f"Quantos produtos? "))
-total1 = preco1 * quantos1
+def calcular_reajuste(salario_atual):
+    aumento = salario_atual * 0.15
+    novo_salario = salario_atual + aumento
+    return aumento, novo_salario
 
-produto2 = input("Digite o nome de outro produto: ")
-preco2 = float(input(f"Digite o Preço do segundo: R$ "))
-quantos2 = float(input(f"Quantos produtos? "))
-total2 = preco2 * quantos2
+salario = float(input("Digite o salário atual: R$ "))
+valor_aumento, salario_final = calcular_reajuste(salario)
 
-produto3 = input("Digite o nome de outro produto: ")
-preco3 = float(input(f"Digite o Preço do terceiro: R$ "))
-quantos3 = float(input(f"Quantos produtos? "))
-total3 = preco3 * quantos3
-
-total_compra = total1 + total2 + total3
-print("\n--- RESUMO DA COMPRA ---")
-print(f"{produto1} ({quantos1} X ): R$ {total1:.2f}")
-print(f"{produto2} ({quantos2} X ): R$ {total2:.2f}")
-print(f"{produto3} ({quantos3} X ): R$ {total3:.2f}")
-print(f"\nValor total de toda a compra: R$ {total_compra:.2f}")
+print(f"\nAumento (15%): R$ {valor_aumento:.2f}")
+print(f"Novo salário: R$ {salario_final:.2f}")
